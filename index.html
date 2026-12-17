@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Compass</title>
+  <meta name="description" content="Plan balanced days from weekly goals." />
+  <meta name="theme-color" content="#F4F1FA" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Compass" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="format-detection" content="telephone=no" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="app.css?v=1e3b3df9df" />
+</head>
+<body class="min-h-screen">
+  <div id="root"></div>
+  <div id="sheet-root"></div>
+  <div id="toast-container" style="bottom:calc(6rem + env(safe-area-inset-bottom))" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-[60] pointer-events-none w-[92%] max-w-sm"></div>
+  <script src="app.js?v=1e3b3df9df"></script>
+  <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>
+</body>
+</html>
